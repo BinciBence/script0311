@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        table {
+            border: 1px solid black;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        h1, h4 {
+            text-align: center;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td><h1>Nyíregyháza napi időjárás jelentése</h1></td>
+        </tr>
+        <tr>
+            <td><h4 id="datum"></h4></td>
+        </tr>
+        <tr>
+            <td><h4 id="kelte"></h4></td>
+        </tr>
+        <tr>
+            <td><h4 id="nyugta"></h4></td>
+        </tr>
+        <tr>
+            <td><h4 id="min"></h4></td>
+        </tr>
+        <tr>
+            <td><h4 id="max"></h4></td>
+        </tr>
+    </table>
+    
+    <script src="script.js"></script>
+</body>
+</html>
